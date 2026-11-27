@@ -1,0 +1,1 @@
+Start-Process "C:\Program Files\Google\Chrome\Application\chrome.exe" -ArgumentList "http://localhost/portal-incidencias/public/index.php"
