@@ -1,1 +1,14 @@
 Start-Process "C:\Program Files\Google\Chrome\Application\chrome.exe" -ArgumentList "http://localhost/portal-incidencias/public/index.php"
+También:   notepad C:\xampp\apache\conf\extra\httpd-vhosts.conf 
+Añadir:
+
+ <VirtualHost *:80>
+    ServerName portal-incidencias.local
+    DocumentRoot "C:/xampp/htdocs/portal-incidencias/public"
+
+    <Directory "C:/xampp/htdocs/portal-incidencias/public">
+        Options -Indexes +FollowSymLinks
+        AllowOverride All
+        Require all granted
+    </Directory>
+</VirtualHost>
