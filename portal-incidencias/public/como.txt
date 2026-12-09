@@ -1,4 +1,4 @@
-Start-Process "C:\Program Files\Google\Chrome\Application\chrome.exe" -ArgumentList "http://localhost/portal-incidencias/public/index.php"
+Start-Process "C:\Program Files\Google\Chrome\Application\chrome.exe" -ArgumentList "http://localhost/index.php"
 También:   notepad C:\xampp\apache\conf\extra\httpd-vhosts.conf 
 Añadir:
 
